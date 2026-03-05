@@ -1,0 +1,22 @@
+1-Explique por que o HeapSort possui complexidade O(n log n) garantida em todos os casos, enquanto o ShellSort não possui complexidade previsível.
+O HeapSort demonstra uma complexidade de O(n log n) garanti em todas as situações pois ela emprega uma estrutura de dados conhecida como heap (árvore binária).No algoritmo inicialmente cria se uma heap a partir do vetor o que requer O(n).Em seguida o algoritmo remove o maior elemento da heap e reorganiza a estrutura operação que leva O(log n)para cada elemento.Como isso acontece n vezes o custo total é O(n log n)independentemente da ordem inicial dos dados seja no melhor no médio ou no pior caso.Além disso o ShellSort não tem uma complexidade previsível porque seu desempenho varia de acordo com a sequência de incrementos (gaps) utilizada para comparar os elementos.O número de comparações e movimentações pode variar significativamente dependendo da ordem e da disposição dos dados no vetor. Certas sequências facilitam o algoritmo ao mesmo tempo que outras podem aproximá-lo de O(n²).Assim no ShellSort não há uma complexidade garantida única para todos os casos.
+
+3-Analise as afirmativas:
+I – ShellSort é estável.
+II – HeapSort utiliza estrutura baseada em árvore binária completa.
+III – HeapSort depende da sequência de gaps.
+IV – ShellSort é uma melhoria do Insertion Sort.
+Assinale a alternativa correta:
+A) Apenas II e IV
+B) Apenas I e III
+C) Apenas II, III e IV
+D) Apenas II e III
+E) Todas estão corretas
+a alternativa correta e a (A)II e IV
+
+4-Em um sistema que processa milhões de registros diariamente, qual algoritmo seria mais indicado? Justifique considerando complexidade e previsibilidade.
+O HeapSort seria mais adequado para um sistema que lida com milhões de informações por dia.Isso se deve ao fato de que o HeapSort tem uma complexidade de O(n log n) confiável em cada uma das situações (melhor, média e pior)o que faz com que seu desempenho seja possível mesmo com um grande volume de dados.Essa previsibilidade é crucial para sistemas que necessitam de um tempo de processamento constante.Porém o ShellSort não tem uma complexidade fixa já que seu desempenho varia de acordo com a sequência de gaps aplicada podendo apresentar variações significativas conforme a implementação e os dados.Assim em sistemas que lidam com grandes volumes de dados o HeapSort é mais seguro já que assegura um desempenho de O(n log n) em toda circunstância.
+
+5-Explique como a estrutura Heap pode ser utilizada em algoritmos de grafos e cite um exemplo.
+(Espera-se menção ao uso em fila de prioridade, como no algoritmo de Dijkstra.)
+Em algoritmos de grafos a estrutura Heap pode ser usada para criar uma fila de prioridade que possibilita o acesso rápido ao elemento de menor ou maior prioridade.Em diversos algoritmos de grafos é necessário selecionar repetidamente o vértice de menor custo ou menor distância. A Heap permite a execução dessa operação de maneira eficiente oferecendo uma complexidade de O(log n) para inclusão de um exemplo disso é o algoritmo de Dijkstra que determina o caminho mais curto entre um vértice inicial e os demais vértices de um grafo.No algoritmo a Heap atua como uma fila de prioridade garantindo a seleção constante do vértice ainda não processado com a menor distância acumulada.Assim a utilização da Heap aumenta a eficácia do algoritmo diminuindo o tempo de execução para cerca de O((V + E) log V)sendo V o total de vértices e E o total de arestas do grafo.
